@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kinetic Gradient Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Kinetic Gradient Lab</h1>
+    <p>Procedural motion graphics canvas with parameterized color and flow fields.</p>
+  </header>
+
+  <main>
+    <section class="panel scene">
+      <h2>Render Surface</h2>
+      <canvas id="art" width="900" height="480"></canvas>
+    </section>
+
+    <section class="panel controls">
+      <h2>Shader-like Controls</h2>
+      <label>Flow frequency
+        <input id="freq" type="range" min="1" max="30" value="12" />
+      </label>
+      <label>Motion speed
+        <input id="speed" type="range" min="1" max="40" value="18" />
+      </label>
+      <label>Contrast
+        <input id="contrast" type="range" min="10" max="100" value="62" />
+      </label>
+      <label>Hue shift
+        <input id="hue" type="range" min="0" max="360" value="170" />
+      </label>
+      <div class="actions">
+        <button id="toggle">Pause</button>
+        <button id="randomize">Randomize</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
